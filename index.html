@@ -2,27 +2,55 @@
 <html lang="cs">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Hospodář</title>
-  <link rel="manifest" href="manifest.json">
+
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" href="./icon.png">
+  <link rel="apple-touch-icon" href="./icon.png">
+
   <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Hospodář">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
   <style>
-    html, body {
-      margin: 0;
-      padding: 0;
+    html {
       width: 100%;
       height: 100%;
-      overflow: hidden;
+      background: #0f172a;
     }
+
+    body {
+      margin: 0;
+      box-sizing: border-box;
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+      overflow: hidden;
+      background: #0f172a;
+
+      padding-top: env(safe-area-inset-top, 0px);
+      padding-right: env(safe-area-inset-right, 0px);
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+      padding-left: env(safe-area-inset-left, 0px);
+    }
+
     iframe {
       width: 100%;
       height: 100%;
       border: none;
       display: block;
+      background: #0f172a;
     }
   </style>
+
 </head>
 <body>
-  <iframe src="https://script.google.com/macros/s/AKfycbx_FgbISAe1-XEadp_vHndxniOR2mneF60iCQroqgshRYsFBw5nabXXF2Zqw6vBfT219w/exec"></iframe>
+    <iframe
+    title="Hospodář – domácí rozpočet"
+    src="https://script.google.com/macros/s/AKfycbx_FgbISAe1-XEadp_vHndxniOR2mneF60iCQroqgshRYsFBw5nabXXF2Zqw6vBfT219w/exec">
+  </iframe>
+
 </body>
 </html>
